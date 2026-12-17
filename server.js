@@ -39,7 +39,7 @@ const redis = (REDIS_URL && REDIS_TOKEN) ? new Redis({ url: REDIS_URL, token: RE
 
 const WIB = 'Asia/Jakarta';
 const MAKS_LOG = 3000;                 // jumlah riwayat yang disimpan
-const OFFLINE_MS = 75000;              // alat dianggap offline jika tidak ada heartbeat 75 detik
+const OFFLINE_MS = 40000;              // alat dianggap offline jika tidak ada heartbeat 75 detik
 const DUA_HARI = 2 * 24 * 60 * 60;     // umur kunci harian di Redis (detik)
 
 const normUid = u => String(u || '').toUpperCase().replace(/[^0-9A-F]/g, '');
