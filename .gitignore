@@ -1,0 +1,5 @@
+.env
+logs.json
+node_modules
+
+users.json
